@@ -73,14 +73,3 @@ jupyter notebook aiml_week1_annotated.ipynb
 ```
 
 4. Run all cells from top to bottom
-
-## 📈 Next Steps
-
-Possible extensions to this analysis:
-- Break down survival rate by `Sex` and `Pclass`
-- Engineer new features (e.g. family size from `SibSp` + `Parch`)
-- Build a predictive model (logistic regression, decision tree, etc.) for `Survived`
-
-## 📄 License
-
-This project is for educational purposes as part of an AI/ML course (Week 1 assignment).
